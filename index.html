@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A lightweight static website for testing web hosting on a server." />
+  <title>Server Test Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card hero">
+      <span class="badge">
+        <span class="badge-dot"></span>
+        Live
+      </span>
+      <h1>Website Successfully Hosted</h1>
+      <p class="description">This website is running correctly on the server.</p>
+
+      <div class="clock" aria-live="polite">
+        <span id="datetime">Loading current date &amp; time&hellip;</span>
+      </div>
+    </section>
+
+    <section class="card status-card" aria-label="Server status">
+      <h2 class="status-title">Server Status</h2>
+      <ul class="status-list">
+        <li class="status-item">
+          <span class="status-label">Status</span>
+          <span class="status-value">
+            <span class="status-dot"></span>
+            Online
+          </span>
+        </li>
+        <li class="status-item">
+          <span class="status-label">Environment</span>
+          <span class="status-value">Production</span>
+        </li>
+        <li class="status-item">
+          <span class="status-label">Version</span>
+          <span class="status-value">1.0</span>
+        </li>
+      </ul>
+
+      <button id="testBtn" class="btn" type="button">Test Connection</button>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer class="footer">
+      <p>Server Test Website &middot; Ready for deployment</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
